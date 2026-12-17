@@ -4,7 +4,7 @@ A hospital manager asks: **where are our time and money going?**
 
 I used SQL to analyse visits, costs, diagnoses and length of stay, then built a Tableau dashboard of the results.
 
-**Dashboard:** [Hospital Operations Analysis on Tableau Public]([https://public.tableau.com/app/profile/rashmi.ananda.selvam](https://public.tableau.com/views/HospitalOperationsAnalysis_17975078352940/Dashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)) 
+**Dashboard:** [Hospital Operations Analysis on Tableau Public](https://public.tableau.com/views/HospitalOperationsAnalysis_17975078352940/Dashboard)
 
 ![Dashboard](dashboard.png)
 
